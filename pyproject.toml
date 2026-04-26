@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xhline"
+version = "0.1.2"
+description = "A simple package that provides an xhline module with long text strings."
+authors = [{name = "xhline Author"}]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = ["requests"]
+
+[tool.setuptools]
+packages = ["xhline"]
